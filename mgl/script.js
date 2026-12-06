@@ -42,14 +42,6 @@ if (!reduce && matchMedia('(pointer: fine)').matches) {
   });
 }
 
-// GitHub links — вставь ссылку на репозиторий сюда, она подставится во все кнопки GitHub
-const GITHUB_URL = '';
-if (GITHUB_URL) {
-  document.querySelectorAll('[data-github]').forEach(a => {
-    a.href = GITHUB_URL; a.target = '_blank'; a.rel = 'noopener';
-  });
-}
-
 // Lightbox
 const lb = document.getElementById('lightbox');
 const lbImg = lb.querySelector('img');

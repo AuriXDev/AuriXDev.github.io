@@ -495,3 +495,23 @@ input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; appear
 .users b { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; margin-right: -4px; }
 .users-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 0 rgba(76,175,110,.6); animation: ping 2.2s ease-out infinite; }
 @keyframes ping { to { box-shadow: 0 0 0 10px rgba(76,175,110,0); } }
+
+/* Social links and support actions */
+.telegram-link { flex: 0 0 auto; }
+.foot-inner .telegram-link { color: var(--text); }
+.stub-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Local crash log analyzer */
+.log-upload { margin-bottom: 16px; }
+.log-upload input { height: auto; padding: 10px 12px; }
+.log-upload input::file-selector-button { border: 0; border-radius: 6px; padding: 7px 10px; margin-right: 12px; cursor: pointer; }
+.log-tool #log-text { font-family: ui-monospace, Consolas, monospace; min-height: 180px; }
+.log-tool .log-hint { margin: 10px 0 16px; font-size: 12px; }
+.log-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.log-actions .mini { margin-top: 0; }
+#log-status { color: var(--muted); font-size: 14px; margin: 18px 0 0; }
+.log-finding { margin-top: 14px; padding: 18px; border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: 10px; }
+.log-finding h3 { font-size: 16px; margin: 0 0 8px; }
+.log-finding p { font-size: 14px; color: var(--muted); margin: 0 0 12px; }
+.log-finding summary { cursor: pointer; color: var(--green-hi); font-size: 13px; }
+.log-finding pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.6 ui-monospace, Consolas, monospace; margin: 12px 0 0; }
