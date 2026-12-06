@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Silkscreen&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=log-buttons-2">
 </head>
 <body>
 
@@ -45,10 +45,10 @@
         <span class="glyph" data-seed="logs"></span>
         <h2 id="log-title">Почему Minecraft вылетел?</h2>
         <p>Загрузи latest.log, crash-report или вставь вывод консоли. Анализатор ищет известные признаки ошибок прямо в браузере — файл никуда не отправляется.</p>
-        <label class="field log-upload"><span>Файл лога · до 5 МБ</span><input id="log-file" type="file" accept=".log,.txt,text/plain"></label>
+        <div class="field log-upload"><span>Файл лога · до 5 МБ</span><div class="log-file-row"><label class="log-file-button"><input id="log-file" type="file" accept=".log,.txt,text/plain"><span>Выбрать файл</span></label><span id="log-filename">Файл не выбран</span></div></div>
         <label class="field"><span>Текст лога</span><textarea id="log-text" rows="9" spellcheck="false" placeholder="Вставь полный crash-report или лог запуска…"></textarea></label>
         <p class="log-hint">Логи находятся в папках logs и crash-reports внутри папки игры. Разбор основан на признаках ошибок, поэтому результат — подсказка для диагностики.</p>
-        <div class="log-actions"><button class="btn btn-sm" type="button" id="log-run">Разобрать лог</button><button class="mini" type="button" id="log-clear">Очистить</button></div>
+        <div class="log-actions"><button class="log-action log-action-primary" type="button" id="log-run">Разобрать лог</button><button class="log-action" type="button" id="log-clear">Очистить</button></div>
         <p id="log-status" role="status">Загрузи файл или вставь текст лога.</p>
         <div id="log-results"></div>
       </section>

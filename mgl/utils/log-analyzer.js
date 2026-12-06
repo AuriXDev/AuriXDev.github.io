@@ -41,11 +41,12 @@
       const text = await file.text();
       if (current !== generation) return;
       input.value = text;
+      $('log-filename').textContent = file.name;
       resetResult('Загружен ' + file.name + '. Нажми «Разобрать лог».');
     } catch { if (current === generation) resetResult('Не удалось прочитать файл. Попробуй вставить текст.'); }
     event.target.value = '';
   });
-  $('log-clear').addEventListener('click', () => { generation++; input.value = ''; resetResult('Загрузи файл или вставь текст лога.'); input.focus(); });
+  $('log-clear').addEventListener('click', () => { generation++; input.value = ''; $('log-filename').textContent = 'Файл не выбран'; resetResult('Загрузи файл или вставь текст лога.'); input.focus(); });
   $('log-run').addEventListener('click', () => {
     output.replaceChildren();
     if (!input.value.trim()) { status.textContent = 'Сначала загрузи файл или вставь текст лога.'; return; }
